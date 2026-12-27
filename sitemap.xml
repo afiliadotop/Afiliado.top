@@ -1,28 +1,10 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="https://www.sitemaps.org/schemas/sitemap/0.9">
-
-  <url>
-    <loc>https://afiliado.top/</loc>
-    <lastmod>2025-04-25</lastmod>
-    <priority>1.0</priority>
-  </url>
-
-  <url>
-    <loc>https://afiliado.top/ofertas.html</loc>
-    <lastmod>2025-04-25</lastmod>
-    <priority>0.8</priority>
-  </url>
-
-  <url>
-    <loc>https://afiliado.top/blog.html</loc>
-    <lastmod>2025-04-25</lastmod>
-    <priority>0.7</priority>
-  </url>
-
-  <url>
-    <loc>https://afiliado.top/contato.html</loc>
-    <lastmod>2025-04-25</lastmod>
-    <priority>0.6</priority>
-  </url>
-
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+  <url><loc>https://afiliado.top/</loc></url>
+  <url><loc>https://afiliado.top/Ofertas_Shopee.html</loc></url>
+  <url><loc>https://afiliado.top/Ofertas_Adidas.html</loc></url>
+  <url><loc>https://afiliado.top/Ofertas_Dafiti.html</loc></url>
+  <url><loc>https://afiliado.top/Ofertas_MonteCarlo.html</loc></url>
+  <url><loc>https://afiliado.top/Ofertas_Posthaus.html</loc></url>
+  <url><loc>https://afiliado.top/contato.html</loc></url>
 </urlset>
